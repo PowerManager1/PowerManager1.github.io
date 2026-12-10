@@ -214,3 +214,29 @@ main p a{display:inline-block;min-height:44px;padding:10px 2px;box-sizing:border
 .briefing [hidden]{display:none!important}
 .briefing input[aria-invalid="true"],.briefing textarea[aria-invalid="true"],.briefing select[aria-invalid="true"]{border-color:var(--life-hover)}
 .briefing.is-sent .form-fields{display:none}
+
+/* News pages (listing and articles). */
+.news-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.news-card{padding:0 0 24px;overflow:hidden}
+.news-card-media{display:block;width:100%}
+.news-card-media img{display:block;width:100%;height:auto}
+.news-card .news-date,.news-card h2,.news-card p,.news-card .btn{margin-left:24px;margin-right:24px}
+.news-card .news-date{margin-top:20px;margin-bottom:8px;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--silver)}
+.news-card h2{font-size:30px}
+.news-card h2 a{text-decoration:none}
+.news-card h2 a:hover{text-decoration:underline}
+.news-article-head h1{max-width:24ch}
+.article-deck{font-size:22px;line-height:1.4;color:var(--silver)}
+.article-figure{margin:0 0 32px}
+.article-figure img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+.article-figure figcaption{margin-top:8px;font:16px/1.5 "Source Sans 3",sans-serif;color:var(--silver)}
+.press-quote{margin:0 0 24px;padding:4px 0 4px 20px;border-left:3px solid var(--life)}
+.press-quote p{margin:0 0 8px}
+.press-quote .quote-attr{margin:0;color:var(--silver)}
+.news-article h2{margin-top:32px}
+.article-back{margin-top:32px}
+footer.site-footer .legal-row p.nvidia-legal{flex-basis:100%;max-width:none}
+@media(max-width:767px){
+  .news-list{grid-template-columns:1fr}
+  .article-deck{font-size:20px}
+}
